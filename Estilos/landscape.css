@@ -1,11 +1,12 @@
 @charset "UTF-8";
 
-.tt{ display: none;}
+
 
 @media screen and (min-width: 992px) {
     body{
         background-color: white;
     }
+    .tt{ display: none;}
     main{
         width: 400px;
         margin-left: auto;
@@ -16,8 +17,8 @@
     }
 }
 
-@media screen and (max-width: 991px) and (min-width: 480px){
-    
+@media (orientation: landscape){
+    .tt{ display: none;}
 .vid{
     display: block;
     min-width: 100%;
